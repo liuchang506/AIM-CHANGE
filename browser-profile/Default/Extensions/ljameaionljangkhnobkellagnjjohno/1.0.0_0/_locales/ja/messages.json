@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Webサイトのデフォルトのエンコーディングを変更する"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "既定"
+   },
+   "encodingArabic": {
+      "message": "アラビア語"
+   },
+   "encodingBaltic": {
+      "message": "バルト語"
+   },
+   "encodingCeltic": {
+      "message": "ケルト語"
+   },
+   "encodingCentralEuropean": {
+      "message": "中欧"
+   },
+   "encodingChineseSimplified": {
+      "message": "簡体中国語"
+   },
+   "encodingChineseTraditional": {
+      "message": "繁体中国語"
+   },
+   "encodingCyrillic": {
+      "message": "キリル文字"
+   },
+   "encodingGreek": {
+      "message": "ギリシャ語"
+   },
+   "encodingHebrew": {
+      "message": "ヘブライ語"
+   },
+   "encodingJapanese": {
+      "message": "日本語"
+   },
+   "encodingKorean": {
+      "message": "韓国語"
+   },
+   "encodingNordic": {
+      "message": "北欧"
+   },
+   "encodingRomanian": {
+      "message": "ルーマニア語"
+   },
+   "encodingSouthEuropean": {
+      "message": "南欧"
+   },
+   "encodingThai": {
+      "message": "タイ語"
+   },
+   "encodingTurkish": {
+      "message": "トルコ語"
+   },
+   "encodingUnicode": {
+      "message": "Unicode"
+   },
+   "encodingVietnamese": {
+      "message": "ベトナム語"
+   },
+   "encodingWestern": {
+      "message": "西欧"
+   },
+   "staticEncodingList": {
+      "message": "Shift_JIS,EUC-JP,ISO-2022-JP"
+   },
+   "tipCurrent": {
+      "message": "現在のページ"
+   }
+}

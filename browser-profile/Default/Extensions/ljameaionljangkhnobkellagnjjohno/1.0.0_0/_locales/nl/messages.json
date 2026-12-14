@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Wijzig de standaardcodering van de website"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "Standaard"
+   },
+   "encodingArabic": {
+      "message": "Arabisch"
+   },
+   "encodingBaltic": {
+      "message": "Baltisch"
+   },
+   "encodingCeltic": {
+      "message": "Keltisch"
+   },
+   "encodingCentralEuropean": {
+      "message": "Centraal-Europees"
+   },
+   "encodingChineseSimplified": {
+      "message": "Chinees (vereenvoudigd)"
+   },
+   "encodingChineseTraditional": {
+      "message": "Chinees (traditioneel)"
+   },
+   "encodingCyrillic": {
+      "message": "Cyrillisch"
+   },
+   "encodingGreek": {
+      "message": "Grieks"
+   },
+   "encodingHebrew": {
+      "message": "Hebreeuws"
+   },
+   "encodingJapanese": {
+      "message": "Japans"
+   },
+   "encodingKorean": {
+      "message": "Koreaans"
+   },
+   "encodingNordic": {
+      "message": "Noord-Europees"
+   },
+   "encodingRomanian": {
+      "message": "Roemeens"
+   },
+   "encodingSouthEuropean": {
+      "message": "Zuid-Europees"
+   },
+   "encodingThai": {
+      "message": "Thai"
+   },
+   "encodingTurkish": {
+      "message": "Turks"
+   },
+   "encodingUnicode": {
+      "message": "Unicode"
+   },
+   "encodingVietnamese": {
+      "message": "Vietnamees"
+   },
+   "encodingWestern": {
+      "message": "Westers"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1252"
+   },
+   "tipCurrent": {
+      "message": "Huidige pagina"
+   }
+}

@@ -1,0 +1,9 @@
+Donation checkout configuration
+
+The donation modal uses separate Creem checkout URLs:
+- $2 -> https://www.creem.io/payment/prod_6wBb7BR8KfDtF5GhPwoBkQ
+- $4 -> https://www.creem.io/payment/prod_26rAaoBFW1v78u78IfGzfy
+- $9 -> https://www.creem.io/payment/prod_7XHvzSUoXACB3XbJD2Le1B
+- Other amount -> https://www.creem.io/payment/prod_5b8ZjURii7VWWAId0U7hNx
+
+To change a checkout later, edit DONATION_URLS and OTHER_AMOUNT_URL in scripts/donate.js.

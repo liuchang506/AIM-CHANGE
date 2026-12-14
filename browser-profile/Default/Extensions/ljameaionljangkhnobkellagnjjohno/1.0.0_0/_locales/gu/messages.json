@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "વેબસાઇટના ડિફ defaultલ્ટ એન્કોડિંગમાં ફેરફાર કરો"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "ડિફૉલ્ટ"
+   },
+   "encodingArabic": {
+      "message": "અરબી"
+   },
+   "encodingBaltic": {
+      "message": "બાલ્ટિક"
+   },
+   "encodingCeltic": {
+      "message": "સેલ્ટિક"
+   },
+   "encodingCentralEuropean": {
+      "message": "મધ્ય યુરોપિયન"
+   },
+   "encodingChineseSimplified": {
+      "message": "સરળ બનાવેલ ચાઇનીઝ"
+   },
+   "encodingChineseTraditional": {
+      "message": "પરંપરાગત ચાઇનીઝ"
+   },
+   "encodingCyrillic": {
+      "message": "સિરિલિક"
+   },
+   "encodingGreek": {
+      "message": "ગ્રીક"
+   },
+   "encodingHebrew": {
+      "message": "હીબ્રુ"
+   },
+   "encodingJapanese": {
+      "message": "જાપાનીઝ"
+   },
+   "encodingKorean": {
+      "message": "કોરિયન"
+   },
+   "encodingNordic": {
+      "message": "નોર્ડિક"
+   },
+   "encodingRomanian": {
+      "message": "રોમાનિયન"
+   },
+   "encodingSouthEuropean": {
+      "message": "દક્ષિણ યુરોપિયન"
+   },
+   "encodingThai": {
+      "message": "થાઈ"
+   },
+   "encodingTurkish": {
+      "message": "ટર્કીશ"
+   },
+   "encodingUnicode": {
+      "message": "યુનિકોડ"
+   },
+   "encodingVietnamese": {
+      "message": "વિયેતનામીસ"
+   },
+   "encodingWestern": {
+      "message": "પશ્ચિમી"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1252"
+   },
+   "tipCurrent": {
+      "message": "વર્તમાન પાનું"
+   }
+}

@@ -1,0 +1,53 @@
+{
+   "action": {
+      "default_popup": "popup.html"
+   },
+   "background": {
+      "service_worker": "dist/background.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "exclude_matches": [ "https://sso.godaddy.com/*", "https://authentication.td.com/*", "https://*.twitch.tv/*", "https://*.twitchcdn.net/*", "https://*.ext-twitch.tv/*", "https://*.jtvnw.net/*", "https://*.ttvnw.net/*", "https://*.live-video.net/*", "https://www.tuxedocomputers.com/*", "https://*.taobao.com/*", "https://*.time4learning.com/*", "https://*.edgenuity.com/*", "https://www.chewy.com/*", "https://*.duosecurity.com/*", "https://*.tiktok.com/*", "https://kick.com/*", "https://*.dhl.com/*", "https://*.dhl.de/*", "https://mydhl.express.dhl/*", "https://*.costco.com/*", "https://*.costco.ca/*", "https://*.costco.co.uk/*", "https://*.costco.com.mx/*", "https://*.costco.co.kr/*", "https://*.costco.co.jp/*", "https://*.costco.com.tw/*", "https://*.costco.com.au/*", "https://*.costco.es/*", "https://*.costco.fr/*", "https://*.costco.is/*", "https://*.costco.com.cn/*" ],
+      "js": [ "dist/content.js" ],
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_start"
+   } ],
+   "content_security_policy": {
+      "extension_pages": "default-src 'self'; script-src 'wasm-unsafe-eval' 'self'; style-src 'unsafe-inline'; connect-src *; media-src *; img-src data:;"
+   },
+   "declarative_net_request": {
+      "rule_resources": [ {
+         "enabled": true,
+         "id": "4399_rules",
+         "path": "dist/4399_rules.json"
+      } ]
+   },
+   "default_locale": "en",
+   "description": "__MSG_description__",
+   "homepage_url": "https://ruffle.rs/",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "images/icon128.png",
+      "16": "images/icon16.png",
+      "180": "images/icon180.png",
+      "32": "images/icon32.png",
+      "48": "images/icon48.png"
+   },
+   "incognito": "split",
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtQMPVKfKO5hvsaZSZCSuyfof2yfnikOmlmZiZnfqyciWSeYCJgcOADqwfvb2mfwPEE2sng3NrwXclhmvqB5kM3vJ7WLEKAJ+8vbvfJRTDn/3ZPTo7poIL72sJ8LTUSW5ck1DUzZmQ65GeNIrvRj3L1ol4qG+zQLsHejgkZEAowvIQNmsEz2Eht+LSm4/uKhcQOBa47v7WipRzNXnv6szBep/YENJ8PcW1yg8i2nfJJjpaSOk/h0zr6X+7Gn7qQdpYBouZfpoFEfpN1dozqIZdlXZR7HSJugHsdAx8lrqic/43W2/HtXgI757YHkynyYUGD81kAxYx+fxGv7wUZUeZQIDAQAB",
+   "manifest_version": 3,
+   "name": "Ruffle - Flash Emulator",
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "options.html"
+   },
+   "permissions": [ "storage", "scripting", "declarativeNetRequestWithHostAccess" ],
+   "short_name": "Ruffle",
+   "update_url": "https://edge.microsoft.com/extensionwebstorebase/v1/crx",
+   "version": "0.8.0.65535",
+   "version_name": "0.8.0",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "dist/ruffle.js", "dist/*.wasm", "player.html" ]
+   } ]
+}

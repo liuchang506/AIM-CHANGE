@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Izmijenite zadano kodiranje web mjesta"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "Zadano"
+   },
+   "encodingArabic": {
+      "message": "Arapski"
+   },
+   "encodingBaltic": {
+      "message": "baltički"
+   },
+   "encodingCeltic": {
+      "message": "keltski"
+   },
+   "encodingCentralEuropean": {
+      "message": "srednjeeuropski"
+   },
+   "encodingChineseSimplified": {
+      "message": "kineski pojednostavljeni"
+   },
+   "encodingChineseTraditional": {
+      "message": "kineski tradicionalni"
+   },
+   "encodingCyrillic": {
+      "message": "ćirilica"
+   },
+   "encodingGreek": {
+      "message": "Grčki"
+   },
+   "encodingHebrew": {
+      "message": "Hebrejski"
+   },
+   "encodingJapanese": {
+      "message": "Japanski"
+   },
+   "encodingKorean": {
+      "message": "Korejski"
+   },
+   "encodingNordic": {
+      "message": "nordijski"
+   },
+   "encodingRomanian": {
+      "message": "Rumunjski"
+   },
+   "encodingSouthEuropean": {
+      "message": "južnoeuropski"
+   },
+   "encodingThai": {
+      "message": "Tajski"
+   },
+   "encodingTurkish": {
+      "message": "Turski"
+   },
+   "encodingUnicode": {
+      "message": "Unicode"
+   },
+   "encodingVietnamese": {
+      "message": "Vijetnamski"
+   },
+   "encodingWestern": {
+      "message": "zapadni"
+   },
+   "staticEncodingList": {
+      "message": "ISO-8859-2,Windows-1250"
+   },
+   "tipCurrent": {
+      "message": "Trenutna stranica"
+   }
+}

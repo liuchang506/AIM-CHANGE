@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "ปรับเปลี่ยนการเข้ารหัสเริ่มต้นของเว็บไซต์"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "ค่าเริ่มต้น"
+   },
+   "encodingArabic": {
+      "message": "อาหรับ"
+   },
+   "encodingBaltic": {
+      "message": "บอลติก"
+   },
+   "encodingCeltic": {
+      "message": "เซลติก"
+   },
+   "encodingCentralEuropean": {
+      "message": "ยุโรปตอนกลาง"
+   },
+   "encodingChineseSimplified": {
+      "message": "จีน (ตัวย่อ)"
+   },
+   "encodingChineseTraditional": {
+      "message": "จีน (ตัวเต็ม)"
+   },
+   "encodingCyrillic": {
+      "message": "ซีริลลิก"
+   },
+   "encodingGreek": {
+      "message": "กรีก"
+   },
+   "encodingHebrew": {
+      "message": "ฮิบรู"
+   },
+   "encodingJapanese": {
+      "message": "ญี่ปุ่น"
+   },
+   "encodingKorean": {
+      "message": "เกาหลี"
+   },
+   "encodingNordic": {
+      "message": "นอร์ดิก"
+   },
+   "encodingRomanian": {
+      "message": "โรมาเนีย"
+   },
+   "encodingSouthEuropean": {
+      "message": "ยุโรปตอนใต้"
+   },
+   "encodingThai": {
+      "message": "ไทย"
+   },
+   "encodingTurkish": {
+      "message": "ตุรกี"
+   },
+   "encodingUnicode": {
+      "message": "Unicode"
+   },
+   "encodingVietnamese": {
+      "message": "เวียดนาม"
+   },
+   "encodingWestern": {
+      "message": "ยุโรป"
+   },
+   "staticEncodingList": {
+      "message": "Windows-874"
+   },
+   "tipCurrent": {
+      "message": "หน้าปัจจุบัน"
+   }
+}

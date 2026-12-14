@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Изменить кодировку сайта по умолчанию"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "По умолчанию"
+   },
+   "encodingArabic": {
+      "message": "Арабский"
+   },
+   "encodingBaltic": {
+      "message": "Балтийская"
+   },
+   "encodingCeltic": {
+      "message": "Кельтская"
+   },
+   "encodingCentralEuropean": {
+      "message": "Центральноевропейская"
+   },
+   "encodingChineseSimplified": {
+      "message": "Китайская упрощенная"
+   },
+   "encodingChineseTraditional": {
+      "message": "Китайская традиционная"
+   },
+   "encodingCyrillic": {
+      "message": "Кириллица"
+   },
+   "encodingGreek": {
+      "message": "Греческий"
+   },
+   "encodingHebrew": {
+      "message": "Иврит"
+   },
+   "encodingJapanese": {
+      "message": "Японский"
+   },
+   "encodingKorean": {
+      "message": "Корейский"
+   },
+   "encodingNordic": {
+      "message": "Нордическая"
+   },
+   "encodingRomanian": {
+      "message": "Румынский"
+   },
+   "encodingSouthEuropean": {
+      "message": "Южноевропейская"
+   },
+   "encodingThai": {
+      "message": "Тайский"
+   },
+   "encodingTurkish": {
+      "message": "Турецкий"
+   },
+   "encodingUnicode": {
+      "message": "Юникод"
+   },
+   "encodingVietnamese": {
+      "message": "Вьетнамский"
+   },
+   "encodingWestern": {
+      "message": "Западная"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1251,KOI8-R,KOI8-U,ISO-8859-5"
+   },
+   "tipCurrent": {
+      "message": "Текущая страница"
+   }
+}

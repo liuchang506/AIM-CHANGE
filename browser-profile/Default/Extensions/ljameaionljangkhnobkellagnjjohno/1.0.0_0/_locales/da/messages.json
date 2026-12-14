@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Rediger standardkodningen af ​​webstedet"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "Standard"
+   },
+   "encodingArabic": {
+      "message": "Arabisk"
+   },
+   "encodingBaltic": {
+      "message": "Baltisk"
+   },
+   "encodingCeltic": {
+      "message": "Keltisk"
+   },
+   "encodingCentralEuropean": {
+      "message": "Centraleuropæisk"
+   },
+   "encodingChineseSimplified": {
+      "message": "Kinesisk, forenklet"
+   },
+   "encodingChineseTraditional": {
+      "message": "Kinesisk, traditionelt"
+   },
+   "encodingCyrillic": {
+      "message": "Kyrillisk"
+   },
+   "encodingGreek": {
+      "message": "Græsk"
+   },
+   "encodingHebrew": {
+      "message": "Hebræisk"
+   },
+   "encodingJapanese": {
+      "message": "Japansk"
+   },
+   "encodingKorean": {
+      "message": "Koreansk"
+   },
+   "encodingNordic": {
+      "message": "Nordisk"
+   },
+   "encodingRomanian": {
+      "message": "Rumænsk"
+   },
+   "encodingSouthEuropean": {
+      "message": "Sydeuropæisk"
+   },
+   "encodingThai": {
+      "message": "Thailandsk"
+   },
+   "encodingTurkish": {
+      "message": "Tyrkisk"
+   },
+   "encodingUnicode": {
+      "message": "Unicode"
+   },
+   "encodingVietnamese": {
+      "message": "Vietnamesisk"
+   },
+   "encodingWestern": {
+      "message": "Vestlig"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1252"
+   },
+   "tipCurrent": {
+      "message": "Nuværende side"
+   }
+}

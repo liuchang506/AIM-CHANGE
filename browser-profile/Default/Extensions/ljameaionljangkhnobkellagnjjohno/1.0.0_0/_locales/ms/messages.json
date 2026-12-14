@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Ubah suai pengekodan lalai laman web"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "Lalai"
+   },
+   "encodingArabic": {
+      "message": "Bahasa Arab"
+   },
+   "encodingBaltic": {
+      "message": "Baltik"
+   },
+   "encodingCeltic": {
+      "message": "Celtic"
+   },
+   "encodingCentralEuropean": {
+      "message": "Eropah Tengah"
+   },
+   "encodingChineseSimplified": {
+      "message": "Bahasa Cina Mudah"
+   },
+   "encodingChineseTraditional": {
+      "message": "Bahasa Cina Tradisional"
+   },
+   "encodingCyrillic": {
+      "message": "Cyril"
+   },
+   "encodingGreek": {
+      "message": "Bahasa Greek"
+   },
+   "encodingHebrew": {
+      "message": "Bahasa Ibrani"
+   },
+   "encodingJapanese": {
+      "message": "Bahasa Jepun"
+   },
+   "encodingKorean": {
+      "message": "Bahasa Korea"
+   },
+   "encodingNordic": {
+      "message": "Nordic"
+   },
+   "encodingRomanian": {
+      "message": "Bahasa Romania"
+   },
+   "encodingSouthEuropean": {
+      "message": "Eropah Selatan"
+   },
+   "encodingThai": {
+      "message": "Bahasa Thai"
+   },
+   "encodingTurkish": {
+      "message": "Bahasa Turki"
+   },
+   "encodingUnicode": {
+      "message": "Unikod"
+   },
+   "encodingVietnamese": {
+      "message": "Bahasa Vietnam"
+   },
+   "encodingWestern": {
+      "message": "Barat"
+   },
+   "staticEncodingList": {
+      "message": ""
+   },
+   "tipCurrent": {
+      "message": "Muka surat ini"
+   }
+}

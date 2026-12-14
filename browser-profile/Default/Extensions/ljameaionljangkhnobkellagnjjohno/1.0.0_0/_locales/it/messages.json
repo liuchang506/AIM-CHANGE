@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Modifica la codifica predefinita del sito Web"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "Predefinito"
+   },
+   "encodingArabic": {
+      "message": "Arabo"
+   },
+   "encodingBaltic": {
+      "message": "Baltico"
+   },
+   "encodingCeltic": {
+      "message": "Celtico"
+   },
+   "encodingCentralEuropean": {
+      "message": "Europa centrale"
+   },
+   "encodingChineseSimplified": {
+      "message": "Cinese semplificato"
+   },
+   "encodingChineseTraditional": {
+      "message": "Cinese tradizionale"
+   },
+   "encodingCyrillic": {
+      "message": "Cirillico"
+   },
+   "encodingGreek": {
+      "message": "Greco"
+   },
+   "encodingHebrew": {
+      "message": "Ebraico"
+   },
+   "encodingJapanese": {
+      "message": "Giapponese"
+   },
+   "encodingKorean": {
+      "message": "Coreano"
+   },
+   "encodingNordic": {
+      "message": "Nordico"
+   },
+   "encodingRomanian": {
+      "message": "Rumeno"
+   },
+   "encodingSouthEuropean": {
+      "message": "Europa meridionale"
+   },
+   "encodingThai": {
+      "message": "Tailandese"
+   },
+   "encodingTurkish": {
+      "message": "Turco"
+   },
+   "encodingUnicode": {
+      "message": "Unicode"
+   },
+   "encodingVietnamese": {
+      "message": "Vietnamita"
+   },
+   "encodingWestern": {
+      "message": "Europa occidentale"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1252"
+   },
+   "tipCurrent": {
+      "message": "Pagina corrente"
+   }
+}

@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Web sitesinin varsayılan kodlamasını değiştirme"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "Varsayılan"
+   },
+   "encodingArabic": {
+      "message": "Arapça"
+   },
+   "encodingBaltic": {
+      "message": "Baltık"
+   },
+   "encodingCeltic": {
+      "message": "Keltik"
+   },
+   "encodingCentralEuropean": {
+      "message": "Orta Avrupa"
+   },
+   "encodingChineseSimplified": {
+      "message": "Basitleştirilmiş Çince"
+   },
+   "encodingChineseTraditional": {
+      "message": "Çince Geleneksel"
+   },
+   "encodingCyrillic": {
+      "message": "Kiril"
+   },
+   "encodingGreek": {
+      "message": "Yunanca"
+   },
+   "encodingHebrew": {
+      "message": "İbranice"
+   },
+   "encodingJapanese": {
+      "message": "Japonca"
+   },
+   "encodingKorean": {
+      "message": "Korece"
+   },
+   "encodingNordic": {
+      "message": "İskandinav"
+   },
+   "encodingRomanian": {
+      "message": "Rumence"
+   },
+   "encodingSouthEuropean": {
+      "message": "Güney Avrupa"
+   },
+   "encodingThai": {
+      "message": "Tay dili"
+   },
+   "encodingTurkish": {
+      "message": "Türkçe"
+   },
+   "encodingUnicode": {
+      "message": "Unicode"
+   },
+   "encodingVietnamese": {
+      "message": "Vietnam dili"
+   },
+   "encodingWestern": {
+      "message": "Batı"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1254"
+   },
+   "tipCurrent": {
+      "message": "Geçerli sayfa"
+   }
+}

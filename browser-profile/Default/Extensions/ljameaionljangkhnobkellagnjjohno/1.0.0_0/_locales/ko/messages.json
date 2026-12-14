@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "웹 사이트의 기본 인코딩 수정"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "기본값"
+   },
+   "encodingArabic": {
+      "message": "아라비아어"
+   },
+   "encodingBaltic": {
+      "message": "발트어"
+   },
+   "encodingCeltic": {
+      "message": "켈트어"
+   },
+   "encodingCentralEuropean": {
+      "message": "중부 유럽어"
+   },
+   "encodingChineseSimplified": {
+      "message": "중국어 간체"
+   },
+   "encodingChineseTraditional": {
+      "message": "중국어 번체"
+   },
+   "encodingCyrillic": {
+      "message": "키릴 문자"
+   },
+   "encodingGreek": {
+      "message": "그리스어"
+   },
+   "encodingHebrew": {
+      "message": "히브리어"
+   },
+   "encodingJapanese": {
+      "message": "일본어"
+   },
+   "encodingKorean": {
+      "message": "한국어"
+   },
+   "encodingNordic": {
+      "message": "북유럽어"
+   },
+   "encodingRomanian": {
+      "message": "루마니아어"
+   },
+   "encodingSouthEuropean": {
+      "message": "남유럽어"
+   },
+   "encodingThai": {
+      "message": "태국어"
+   },
+   "encodingTurkish": {
+      "message": "터키어"
+   },
+   "encodingUnicode": {
+      "message": "유니코드"
+   },
+   "encodingVietnamese": {
+      "message": "베트남어"
+   },
+   "encodingWestern": {
+      "message": "서유럽어"
+   },
+   "staticEncodingList": {
+      "message": ""
+   },
+   "tipCurrent": {
+      "message": "현재 페이지"
+   }
+}

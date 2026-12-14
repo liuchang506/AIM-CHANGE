@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "வலைத்தளத்தின் இயல்புநிலை குறியாக்கத்தை மாற்றவும்"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "இயல்புநிலை"
+   },
+   "encodingArabic": {
+      "message": "அரபிக்"
+   },
+   "encodingBaltic": {
+      "message": "பால்டிக்"
+   },
+   "encodingCeltic": {
+      "message": "செல்டிக்"
+   },
+   "encodingCentralEuropean": {
+      "message": "சென்ட்ரல் யூரோப்பியன்"
+   },
+   "encodingChineseSimplified": {
+      "message": "எளிதாக்கப்பட்ட சீனம்"
+   },
+   "encodingChineseTraditional": {
+      "message": "சீனம் மரபுவழி"
+   },
+   "encodingCyrillic": {
+      "message": "சிரில்லிக்"
+   },
+   "encodingGreek": {
+      "message": "கிரேக்கம்"
+   },
+   "encodingHebrew": {
+      "message": "ஹீப்ரு"
+   },
+   "encodingJapanese": {
+      "message": "ஜாப்பனீஸ்"
+   },
+   "encodingKorean": {
+      "message": "கொரியன்"
+   },
+   "encodingNordic": {
+      "message": "நார்டிக்"
+   },
+   "encodingRomanian": {
+      "message": "ரோமானியன்"
+   },
+   "encodingSouthEuropean": {
+      "message": "தெற்கு யூரோப்பியன்"
+   },
+   "encodingThai": {
+      "message": "தாய்"
+   },
+   "encodingTurkish": {
+      "message": "டர்கிஷ்"
+   },
+   "encodingUnicode": {
+      "message": "யுனிகோட்"
+   },
+   "encodingVietnamese": {
+      "message": "வியட்னாமீஸ்"
+   },
+   "encodingWestern": {
+      "message": "வெஸ்டர்ன்"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1252"
+   },
+   "tipCurrent": {
+      "message": "தற்போதைய பக்கம்"
+   }
+}

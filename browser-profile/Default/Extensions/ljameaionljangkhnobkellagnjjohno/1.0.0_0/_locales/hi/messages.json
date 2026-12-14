@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "वेबसाइट के डिफ़ॉल्ट एन्कोडिंग को संशोधित करें"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "सामान्य"
+   },
+   "encodingArabic": {
+      "message": "अरबी"
+   },
+   "encodingBaltic": {
+      "message": "Baltic"
+   },
+   "encodingCeltic": {
+      "message": "सेल्टिक"
+   },
+   "encodingCentralEuropean": {
+      "message": "मध्य यूरोपीय"
+   },
+   "encodingChineseSimplified": {
+      "message": "चीनी सरलीकृत"
+   },
+   "encodingChineseTraditional": {
+      "message": "परम्परागत चीनी"
+   },
+   "encodingCyrillic": {
+      "message": "सिरिलिक"
+   },
+   "encodingGreek": {
+      "message": "ग्रीक"
+   },
+   "encodingHebrew": {
+      "message": "हिब्रू"
+   },
+   "encodingJapanese": {
+      "message": "जापानी"
+   },
+   "encodingKorean": {
+      "message": "कोरियाई"
+   },
+   "encodingNordic": {
+      "message": "नोर्डिक"
+   },
+   "encodingRomanian": {
+      "message": "रोमानियाई"
+   },
+   "encodingSouthEuropean": {
+      "message": "दक्षिण यूरोपीय"
+   },
+   "encodingThai": {
+      "message": "थाई"
+   },
+   "encodingTurkish": {
+      "message": "तुर्की"
+   },
+   "encodingUnicode": {
+      "message": "यूनिकोड"
+   },
+   "encodingVietnamese": {
+      "message": "वियतनामी"
+   },
+   "encodingWestern": {
+      "message": "Western"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1252"
+   },
+   "tipCurrent": {
+      "message": "वर्तमान पृष्ठ"
+   }
+}

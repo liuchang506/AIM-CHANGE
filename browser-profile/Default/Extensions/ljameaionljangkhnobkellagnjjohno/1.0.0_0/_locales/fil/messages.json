@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Baguhin ang default na pag-encode ng website"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "Default"
+   },
+   "encodingArabic": {
+      "message": "Arabic"
+   },
+   "encodingBaltic": {
+      "message": "Baltic"
+   },
+   "encodingCeltic": {
+      "message": "Celtic"
+   },
+   "encodingCentralEuropean": {
+      "message": "Central European"
+   },
+   "encodingChineseSimplified": {
+      "message": "Tsino Pinapayak"
+   },
+   "encodingChineseTraditional": {
+      "message": "Tsino Tradisyunal"
+   },
+   "encodingCyrillic": {
+      "message": "Cyrillic"
+   },
+   "encodingGreek": {
+      "message": "Greko"
+   },
+   "encodingHebrew": {
+      "message": "Hebrew"
+   },
+   "encodingJapanese": {
+      "message": "Japanese"
+   },
+   "encodingKorean": {
+      "message": "Korean"
+   },
+   "encodingNordic": {
+      "message": "Nordic"
+   },
+   "encodingRomanian": {
+      "message": "Romanian"
+   },
+   "encodingSouthEuropean": {
+      "message": "South European"
+   },
+   "encodingThai": {
+      "message": "Thai"
+   },
+   "encodingTurkish": {
+      "message": "Turkish"
+   },
+   "encodingUnicode": {
+      "message": "Unicode"
+   },
+   "encodingVietnamese": {
+      "message": "Vietnamese"
+   },
+   "encodingWestern": {
+      "message": "Western"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1252"
+   },
+   "tipCurrent": {
+      "message": "Kasalukuyang pahina"
+   }
+}

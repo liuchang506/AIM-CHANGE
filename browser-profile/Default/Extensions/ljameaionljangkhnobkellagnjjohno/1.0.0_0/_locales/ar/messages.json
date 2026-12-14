@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "تعديل الترميز الافتراضي للموقع"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "الافتراضي"
+   },
+   "encodingArabic": {
+      "message": "العربية"
+   },
+   "encodingBaltic": {
+      "message": "البلطيقيّة"
+   },
+   "encodingCeltic": {
+      "message": "السلتيّة"
+   },
+   "encodingCentralEuropean": {
+      "message": "وسط أوروبا"
+   },
+   "encodingChineseSimplified": {
+      "message": "الصينيّة المبسّطة"
+   },
+   "encodingChineseTraditional": {
+      "message": "الصينيّة التقليديّة"
+   },
+   "encodingCyrillic": {
+      "message": "السيريليّة"
+   },
+   "encodingGreek": {
+      "message": "اليونانية"
+   },
+   "encodingHebrew": {
+      "message": "العبرية"
+   },
+   "encodingJapanese": {
+      "message": "اليابانية"
+   },
+   "encodingKorean": {
+      "message": "الكورية"
+   },
+   "encodingNordic": {
+      "message": "الإسكندنافيّة"
+   },
+   "encodingRomanian": {
+      "message": "الرومانية"
+   },
+   "encodingSouthEuropean": {
+      "message": "جنوب أوروبا"
+   },
+   "encodingThai": {
+      "message": "التايلاندية"
+   },
+   "encodingTurkish": {
+      "message": "التركية"
+   },
+   "encodingUnicode": {
+      "message": "يونيكود"
+   },
+   "encodingVietnamese": {
+      "message": "الفيتنامية"
+   },
+   "encodingWestern": {
+      "message": "غربيّ"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1256,ISO-8859-6"
+   },
+   "tipCurrent": {
+      "message": "الصفحه الحاليه"
+   }
+}

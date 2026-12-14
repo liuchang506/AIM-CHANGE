@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Muutke veebisaidi vaikekodeeringut"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "Vaikimisi"
+   },
+   "encodingArabic": {
+      "message": "araabia keel"
+   },
+   "encodingBaltic": {
+      "message": "Balti"
+   },
+   "encodingCeltic": {
+      "message": "Keldi"
+   },
+   "encodingCentralEuropean": {
+      "message": "Kesk-Euroopa"
+   },
+   "encodingChineseSimplified": {
+      "message": "Hiina (lihtsustatud)"
+   },
+   "encodingChineseTraditional": {
+      "message": "Hiina (traditsiooniline)"
+   },
+   "encodingCyrillic": {
+      "message": "Kirillits"
+   },
+   "encodingGreek": {
+      "message": "kreeka keel"
+   },
+   "encodingHebrew": {
+      "message": "heebrea keel"
+   },
+   "encodingJapanese": {
+      "message": "jaapani keel"
+   },
+   "encodingKorean": {
+      "message": "korea keel"
+   },
+   "encodingNordic": {
+      "message": "Põhjamaade"
+   },
+   "encodingRomanian": {
+      "message": "rumeenia keel"
+   },
+   "encodingSouthEuropean": {
+      "message": "Lõuna-Euroopa"
+   },
+   "encodingThai": {
+      "message": "Tai"
+   },
+   "encodingTurkish": {
+      "message": "türgi keel"
+   },
+   "encodingUnicode": {
+      "message": "Unicode"
+   },
+   "encodingVietnamese": {
+      "message": "vietnami keel"
+   },
+   "encodingWestern": {
+      "message": "Lääne"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1257,ISO-8859-4,ISO-8859-13"
+   },
+   "tipCurrent": {
+      "message": "Käesolev lehekülg"
+   }
+}

@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "ವೆಬ್‌ಸೈಟ್‌ನ ಡೀಫಾಲ್ಟ್ ಎನ್‌ಕೋಡಿಂಗ್ ಅನ್ನು ಮಾರ್ಪಡಿಸಿ"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "ಡಿಫಾಲ್ಟ್"
+   },
+   "encodingArabic": {
+      "message": "Arabic"
+   },
+   "encodingBaltic": {
+      "message": "ಬಾಲ್ಟಿಕ್"
+   },
+   "encodingCeltic": {
+      "message": "ಸೆಲ್ಟಿಕ್"
+   },
+   "encodingCentralEuropean": {
+      "message": "ಮಧ್ಯ ಯುರೋಪಿಯನ್"
+   },
+   "encodingChineseSimplified": {
+      "message": "ಸರಳೀಕೃತ ಚೈನೀಸ್"
+   },
+   "encodingChineseTraditional": {
+      "message": "ಸಾಂಪ್ರದಾಯಿಕ ಚೈನೀಸ್"
+   },
+   "encodingCyrillic": {
+      "message": "ಸಿರಿಲಿಕ್"
+   },
+   "encodingGreek": {
+      "message": "ಗ್ರೀಕ್"
+   },
+   "encodingHebrew": {
+      "message": "Hebrew"
+   },
+   "encodingJapanese": {
+      "message": "ಜಪಾನೀಸ್"
+   },
+   "encodingKorean": {
+      "message": "ಕೊರಿಯನ್"
+   },
+   "encodingNordic": {
+      "message": "ನೋರ್ಡಿಕ್"
+   },
+   "encodingRomanian": {
+      "message": "ರೊಮೇನಿಯನ್"
+   },
+   "encodingSouthEuropean": {
+      "message": "ದಕ್ಷಿಣ ಯುರೋಪಿಯನ್"
+   },
+   "encodingThai": {
+      "message": "ಥಾಯ್"
+   },
+   "encodingTurkish": {
+      "message": "ಟರ್ಕಿಶ್"
+   },
+   "encodingUnicode": {
+      "message": "ಯುನಿಕೋಡ್"
+   },
+   "encodingVietnamese": {
+      "message": "ವಿಯೇಟ್ನಾಮಿಸ್"
+   },
+   "encodingWestern": {
+      "message": "ವೆಸ್ಟರ್ನ್"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1252"
+   },
+   "tipCurrent": {
+      "message": "ಪ್ರಸ್ತುತ ಪುಟ"
+   }
+}

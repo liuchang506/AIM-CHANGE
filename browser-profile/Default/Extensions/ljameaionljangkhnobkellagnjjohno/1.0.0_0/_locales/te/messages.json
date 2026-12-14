@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "వెబ్‌సైట్ యొక్క డిఫాల్ట్ ఎన్‌కోడింగ్‌ను సవరించండి"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "డిఫాల్ట్"
+   },
+   "encodingArabic": {
+      "message": "అరబిక్"
+   },
+   "encodingBaltic": {
+      "message": "బాల్టిక్"
+   },
+   "encodingCeltic": {
+      "message": "సెల్టిక్"
+   },
+   "encodingCentralEuropean": {
+      "message": "మధ్య యూరోపియన్"
+   },
+   "encodingChineseSimplified": {
+      "message": "సరళీకృత చైనీస్"
+   },
+   "encodingChineseTraditional": {
+      "message": "సంప్రదాయ చైనీస్"
+   },
+   "encodingCyrillic": {
+      "message": "సిరిలిక్"
+   },
+   "encodingGreek": {
+      "message": "గ్రీక్"
+   },
+   "encodingHebrew": {
+      "message": "హిబ్రూ"
+   },
+   "encodingJapanese": {
+      "message": "జపనీస్"
+   },
+   "encodingKorean": {
+      "message": "కొరియన్"
+   },
+   "encodingNordic": {
+      "message": "నోర్డిక్"
+   },
+   "encodingRomanian": {
+      "message": "రొమేనియన్"
+   },
+   "encodingSouthEuropean": {
+      "message": "దక్షిణ యూరోపియన్"
+   },
+   "encodingThai": {
+      "message": "థాయ్"
+   },
+   "encodingTurkish": {
+      "message": "టర్కిష్"
+   },
+   "encodingUnicode": {
+      "message": "యునీకోడ్"
+   },
+   "encodingVietnamese": {
+      "message": "వియత్నామీస్"
+   },
+   "encodingWestern": {
+      "message": "పాశ్చాత్య"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1252"
+   },
+   "tipCurrent": {
+      "message": "ప్రస్తుత పేజీ"
+   }
+}

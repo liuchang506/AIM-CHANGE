@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Modifiqueu la codificació predeterminada del lloc web"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "Predeterminat"
+   },
+   "encodingArabic": {
+      "message": "Àrab"
+   },
+   "encodingBaltic": {
+      "message": "Bàltic"
+   },
+   "encodingCeltic": {
+      "message": "Cèltic"
+   },
+   "encodingCentralEuropean": {
+      "message": "Europa central"
+   },
+   "encodingChineseSimplified": {
+      "message": "Xinès simplificat"
+   },
+   "encodingChineseTraditional": {
+      "message": "Xinès tradicional"
+   },
+   "encodingCyrillic": {
+      "message": "Ciríl·lic"
+   },
+   "encodingGreek": {
+      "message": "Grec"
+   },
+   "encodingHebrew": {
+      "message": "Hebreu"
+   },
+   "encodingJapanese": {
+      "message": "Japonès"
+   },
+   "encodingKorean": {
+      "message": "Coreà"
+   },
+   "encodingNordic": {
+      "message": "Nòrdic"
+   },
+   "encodingRomanian": {
+      "message": "Romanès"
+   },
+   "encodingSouthEuropean": {
+      "message": "Europa meridional"
+   },
+   "encodingThai": {
+      "message": "Tailandès"
+   },
+   "encodingTurkish": {
+      "message": "Turc"
+   },
+   "encodingUnicode": {
+      "message": "Unicode"
+   },
+   "encodingVietnamese": {
+      "message": "Vietnamita"
+   },
+   "encodingWestern": {
+      "message": "Occidental"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1252"
+   },
+   "tipCurrent": {
+      "message": "Pàgina actual"
+   }
+}

@@ -1,0 +1,68 @@
+{
+   "am_banner": {
+      "message": "Playing Preview • Play full song with Apple Music"
+   },
+   "am_button_connect": {
+      "message": "Connect"
+   },
+   "am_button_disconnect": {
+      "message": "Disconnect"
+   },
+   "button_cancel": {
+      "message": "Cancel"
+   },
+   "button_done": {
+      "message": "Done"
+   },
+   "button_not_now": {
+      "message": "Not Now"
+   },
+   "button_rate": {
+      "message": "Rate us!"
+   },
+   "delete_all": {
+      "message": "Delete"
+   },
+   "delete_main": {
+      "message": "Delete all songs"
+   },
+   "delete_sub": {
+      "message": "Are you sure you want to delete all your songs?"
+   },
+   "disconnect_sub": {
+      "message": "Song previews will still be available"
+   },
+   "extDesc": {
+      "message": "Что это за песня? Легко идентифицируйте музыку из браузера! Получите тексты песен, музыкальные клипы, историю песен и их исполнителей."
+   },
+   "extName": {
+      "message": "Music Identifier - Найти любую песню в браузера"
+   },
+   "library_new": {
+      "message": "New"
+   },
+   "library_no_shazams_sub": {
+      "message": "No recent history"
+   },
+   "nomatch_couldnt_catch": {
+      "message": "Couldn't quite catch that"
+   },
+   "nomatch_no_audio": {
+      "message": "Make sure you’re in the tab that’s playing music"
+   },
+   "nomatch_no_audio_main": {
+      "message": "No music playing in current tab"
+   },
+   "nomatch_no_audio_sub": {
+      "message": "Make sure you’re in the tab playing music and try again"
+   },
+   "nomatch_no_result": {
+      "message": "No Result"
+   },
+   "nomatch_please_try_again": {
+      "message": "Please try again"
+   },
+   "nomatch_try_again": {
+      "message": "Try again"
+   }
+}

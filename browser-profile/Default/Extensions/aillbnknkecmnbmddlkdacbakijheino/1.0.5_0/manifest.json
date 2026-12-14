@@ -1,0 +1,38 @@
+{
+   "action": {
+      "default_icon": "static/icons/icon-38.png",
+      "default_popup": "components/index.html"
+   },
+   "background": {
+      "service_worker": "scripts/bg.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "css": [ "static/styles/rate-us.css" ],
+      "js": [ "scripts/content.js" ],
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_start"
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+   },
+   "default_locale": "en",
+   "description": "__MSG_extDesc__",
+   "host_permissions": [ "*://*/*" ],
+   "icons": {
+      "128": "static/icons/icon-128.png",
+      "16": "static/icons/icon-16.png",
+      "38": "static/icons/icon-38.png",
+      "64": "static/icons/icon-64.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAs5wHlb0hvjzWyKTXWHC7ZpNT5P8qq2InNKEXqVzIiUnN+yHJmwgpsyfh5yRmvleTh6rOniEJKMInEIKVQeoU89pVJsSv0zpJj5rkA+qUd1sszMdTqAX03VAbk/gtZeepjVFZe/IfjgtIA0iOlGAeA5E/jlz0jF5Qu4+PI2tRjC1fAhl3Nzu3z61UXZtVUre+TzeullVzdDl4zCQwV3aFbsyMchl5QBZ8AClFs1HR5hvCCitSjnCpYJjzhOS4KhT4rkAxzmz9f3HeSFn3ErAknAvUB78tTe+ul/XroJZ/buBn5FvFkh5WIza2QGW3iQEHiptDPjHRkCQbq02ykm+V6wIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extName__",
+   "permissions": [ "tabs", "tabCapture", "storage", "unlimitedStorage", "scripting" ],
+   "update_url": "https://edge.microsoft.com/extensionwebstorebase/v1/crx",
+   "version": "1.0.5",
+   "web_accessible_resources": [ {
+      "matches": [ "*://*/*" ],
+      "resources": [ "static/*", "static/icons/icon-128.png", "static/icons/icon-38.png", "static/icons/rate-us-logo.svg", "static/icons/btn-close.svg", "scripts/libs/*.jpeg", "scripts/libs/*.wasm", "static/fonts/FontsFree-Net-SF-Pro-Rounded-Semibold.ttf", "static/fonts/FontsFree-Net-SF-Pro-Rounded-Regular.ttf" ]
+   } ]
+}

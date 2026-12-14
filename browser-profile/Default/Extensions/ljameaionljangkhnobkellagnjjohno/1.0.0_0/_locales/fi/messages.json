@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Muokkaa verkkosivuston oletuskoodausta"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "Oletus"
+   },
+   "encodingArabic": {
+      "message": "arabia"
+   },
+   "encodingBaltic": {
+      "message": "baltialainen"
+   },
+   "encodingCeltic": {
+      "message": "kelttiläinen"
+   },
+   "encodingCentralEuropean": {
+      "message": "keskieurooppalainen"
+   },
+   "encodingChineseSimplified": {
+      "message": "yksinkertaistettu kiina"
+   },
+   "encodingChineseTraditional": {
+      "message": "perinteinen kiina"
+   },
+   "encodingCyrillic": {
+      "message": "kyrillinen"
+   },
+   "encodingGreek": {
+      "message": "kreikka"
+   },
+   "encodingHebrew": {
+      "message": "heprea"
+   },
+   "encodingJapanese": {
+      "message": "japani"
+   },
+   "encodingKorean": {
+      "message": "korea"
+   },
+   "encodingNordic": {
+      "message": "pohjoismainen"
+   },
+   "encodingRomanian": {
+      "message": "romania"
+   },
+   "encodingSouthEuropean": {
+      "message": "eteläeurooppalainen"
+   },
+   "encodingThai": {
+      "message": "thai"
+   },
+   "encodingTurkish": {
+      "message": "turkki"
+   },
+   "encodingUnicode": {
+      "message": "unicode"
+   },
+   "encodingVietnamese": {
+      "message": "vietnam"
+   },
+   "encodingWestern": {
+      "message": "länsimainen"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1252,ISO-8859-15"
+   },
+   "tipCurrent": {
+      "message": "Nykyinen sivu"
+   }
+}

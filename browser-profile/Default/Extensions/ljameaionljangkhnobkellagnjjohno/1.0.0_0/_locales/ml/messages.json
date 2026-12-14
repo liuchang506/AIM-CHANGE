@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "വെബ്‌സൈറ്റിന്റെ സ്ഥിരസ്ഥിതി എൻ‌കോഡിംഗ് പരിഷ്‌ക്കരിക്കുക"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "സ്ഥിരസ്ഥിതി"
+   },
+   "encodingArabic": {
+      "message": "അറബിക്ക്"
+   },
+   "encodingBaltic": {
+      "message": "ബാള്‍ട്ടിക്"
+   },
+   "encodingCeltic": {
+      "message": "കെല്‍റ്റിക്"
+   },
+   "encodingCentralEuropean": {
+      "message": "മദ്ധ്യ യുറോപ്യന്‍"
+   },
+   "encodingChineseSimplified": {
+      "message": "ചൈനീസ് ലളിതം"
+   },
+   "encodingChineseTraditional": {
+      "message": "ചൈനീസ് പരമ്പരാഗതം"
+   },
+   "encodingCyrillic": {
+      "message": "സിറിലിക്"
+   },
+   "encodingGreek": {
+      "message": "ഗ്രീക്ക്"
+   },
+   "encodingHebrew": {
+      "message": "ഹീബ്രു"
+   },
+   "encodingJapanese": {
+      "message": "ജാപ്പനീസ്"
+   },
+   "encodingKorean": {
+      "message": "കൊറിയന്‍"
+   },
+   "encodingNordic": {
+      "message": "നോര്‍ഡിക്"
+   },
+   "encodingRomanian": {
+      "message": "റുമാനിയന്‍"
+   },
+   "encodingSouthEuropean": {
+      "message": "സൌത്ത് യൂറോപ്യന്‍"
+   },
+   "encodingThai": {
+      "message": "തായ്"
+   },
+   "encodingTurkish": {
+      "message": "ടര്‍ക്കിഷ്"
+   },
+   "encodingUnicode": {
+      "message": "യൂണിക്കോഡ്"
+   },
+   "encodingVietnamese": {
+      "message": "വിയറ്റ്നാമീസ്"
+   },
+   "encodingWestern": {
+      "message": "പാശ്ചാത്യം"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1252"
+   },
+   "tipCurrent": {
+      "message": "നിലവിലെ പേജ്"
+   }
+}

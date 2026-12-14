@@ -1,0 +1,42 @@
+{
+   "action": {
+      "default_icon": {
+         "19": "i/19.png",
+         "38": "i/38.png"
+      },
+      "default_popup": "popup.html",
+      "default_title": "__MSG_appName__"
+   },
+   "author": "Liming Jin, jinliming2@gmail.com",
+   "background": {
+      "service_worker": "j/background.js",
+      "type": "module"
+   },
+   "default_locale": "en",
+   "description": "__MSG_appDescription__",
+   "homepage_url": "https://github.com/jinliming2/Chrome-Charset",
+   "icons": {
+      "128": "i/128.png",
+      "16": "i/16.png",
+      "19": "i/19.png",
+      "32": "i/32.png",
+      "38": "i/38.png",
+      "64": "i/64.png"
+   },
+   "incognito": "split",
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA21wmXRd+CYWN1UN+geQmna9maKEnzk85eTL7KHgsTPLeypulW/u3HX1Wd69METwimO2LjdpqYGMPJYDCs+04QBDd0ISGj1Qs3rhhZsVgmH4d6csNOgxSloooLVY6p3UELwC4KTzKEyMR40/hYcU5HCreHsD3y75u/cBOfvhk6YuL6SQYJmh3blL/5d6ldqW/ytEm1G1DOvzjE3FRLNDdM1aJAgVD8m36V3blywJjYwmDM0SpmTfYsvBbC1SRLHsBNjH/zIzn4XDgbeeJyoUzCUrbLb8nEhoXKYIdW+cAIBHYWR4zqjraob3gqyW9WPqoTEGUvoBgadoM8MYSF94NoQIDAQAB",
+   "manifest_version": 3,
+   "minimum_chrome_version": "96",
+   "name": "__MSG_appName__",
+   "offline_enabled": true,
+   "optional_host_permissions": [ "\u003Call_urls>" ],
+   "optional_permissions": [ "contextMenus" ],
+   "options_ui": {
+      "open_in_tab": false,
+      "page": "option.html"
+   },
+   "permissions": [ "activeTab", "declarativeNetRequestWithHostAccess", "scripting", "storage" ],
+   "short_name": "__MSG_appShortName__",
+   "update_url": "https://edge.microsoft.com/extensionwebstorebase/v1/crx",
+   "version": "1.0.0"
+}

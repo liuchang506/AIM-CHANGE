@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Módosítsa a webhely alapértelmezett kódolását"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "Alapértelmezett"
+   },
+   "encodingArabic": {
+      "message": "arab"
+   },
+   "encodingBaltic": {
+      "message": "Balti"
+   },
+   "encodingCeltic": {
+      "message": "Kelta"
+   },
+   "encodingCentralEuropean": {
+      "message": "Közép-európai"
+   },
+   "encodingChineseSimplified": {
+      "message": "Kínai egyszerűsített"
+   },
+   "encodingChineseTraditional": {
+      "message": "Kínai (hagyományos)"
+   },
+   "encodingCyrillic": {
+      "message": "Cirill"
+   },
+   "encodingGreek": {
+      "message": "görög"
+   },
+   "encodingHebrew": {
+      "message": "héber"
+   },
+   "encodingJapanese": {
+      "message": "japán"
+   },
+   "encodingKorean": {
+      "message": "koreai"
+   },
+   "encodingNordic": {
+      "message": "Skandináv"
+   },
+   "encodingRomanian": {
+      "message": "román"
+   },
+   "encodingSouthEuropean": {
+      "message": "Dél-európai"
+   },
+   "encodingThai": {
+      "message": "thai"
+   },
+   "encodingTurkish": {
+      "message": "török"
+   },
+   "encodingUnicode": {
+      "message": "Unicode"
+   },
+   "encodingVietnamese": {
+      "message": "vietnámi"
+   },
+   "encodingWestern": {
+      "message": "Nyugat-európai"
+   },
+   "staticEncodingList": {
+      "message": "ISO-8859-2,Windows-1250"
+   },
+   "tipCurrent": {
+      "message": "Aktuális oldal"
+   }
+}

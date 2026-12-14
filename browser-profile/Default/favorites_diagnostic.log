@@ -1,0 +1,38 @@
+2026-12-14 15:08:17.446: [INFO] CurrentProfilePath: E:\aimtraining\browser-profile\Default
+2026-12-14 15:08:17.446: [INFO] Profiles total count: 1
+2026-12-14 15:08:17.446: [INFO] Profile: name=用户配置 1 path=E:\aimtraining\browser-profile\Default lastActive=2026-12-14T15:08:17.428Z
+2026-12-14 15:08:17.446: [INFO] LastUsedProfileDir: E:\aimtraining\browser-profile\Default
+2026-12-14 15:08:17.446: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=E:\aimtraining\browser-profile\Default lastActive=2026-12-14T15:08:17.428Z
+2026-12-14 15:08:17.446: [INFO] OnDoneLoading sync enabled: 0
+2026-12-14 15:08:17.446: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-14 15:08:17.446: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-14 15:08:17.446: [INFO] BookmarksSnapshot Startup total=2 bar=2 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-14 15:08:17.449: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-14 15:08:18.545: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-14 15:08:18.546: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-14 15:08:18.547: [INFO] Primary account changed.
+2026-12-14 15:08:18.547: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-12-14 15:08:18.550: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-14 15:08:18.561: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-14 15:08:25.528: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.528: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.528: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.529: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.529: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.529: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.529: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.529: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.529: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.529: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.529: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.530: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.530: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.530: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.530: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.530: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.530: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.530: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:25.530: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-14 15:08:31.107: [INFO] VisibilityChanged: 0
+2026-12-14 15:08:35.134: [INFO] Sync initialization duration: 16446ms
+2026-12-14 15:09:16.457: [INFO] BookmarksSnapshot Shutdown total=19 bar=21 other=0 mobile=0 showBar=0 showBarNTP=1

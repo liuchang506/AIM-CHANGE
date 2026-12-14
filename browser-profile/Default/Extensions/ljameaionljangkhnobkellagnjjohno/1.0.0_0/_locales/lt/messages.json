@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Pakeiskite numatytąjį svetainės kodavimą"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "Numatytasis"
+   },
+   "encodingArabic": {
+      "message": "Arabų"
+   },
+   "encodingBaltic": {
+      "message": "Baltijos šalių"
+   },
+   "encodingCeltic": {
+      "message": "Keltų"
+   },
+   "encodingCentralEuropean": {
+      "message": "Centrinės Europos"
+   },
+   "encodingChineseSimplified": {
+      "message": "Kinų supaprastintoji"
+   },
+   "encodingChineseTraditional": {
+      "message": "Kinų tradicinė"
+   },
+   "encodingCyrillic": {
+      "message": "Kirilica"
+   },
+   "encodingGreek": {
+      "message": "Graikų"
+   },
+   "encodingHebrew": {
+      "message": "Hebrajų"
+   },
+   "encodingJapanese": {
+      "message": "Japonų"
+   },
+   "encodingKorean": {
+      "message": "Korėjiečių"
+   },
+   "encodingNordic": {
+      "message": "Šiaurės šalių"
+   },
+   "encodingRomanian": {
+      "message": "Rumunų"
+   },
+   "encodingSouthEuropean": {
+      "message": "Pietų Europos"
+   },
+   "encodingThai": {
+      "message": "Tajų"
+   },
+   "encodingTurkish": {
+      "message": "Turkų"
+   },
+   "encodingUnicode": {
+      "message": "Unikodas"
+   },
+   "encodingVietnamese": {
+      "message": "Vietnamiečių"
+   },
+   "encodingWestern": {
+      "message": "Vakarų"
+   },
+   "staticEncodingList": {
+      "message": "Windows-1257,ISO-8859-4,ISO-8859-13"
+   },
+   "tipCurrent": {
+      "message": "Dabartinis puslapis"
+   }
+}

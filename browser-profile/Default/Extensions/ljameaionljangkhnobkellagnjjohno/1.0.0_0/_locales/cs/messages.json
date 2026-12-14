@@ -1,0 +1,74 @@
+{
+   "appDescription": {
+      "message": "Upravit výchozí kódování webu"
+   },
+   "appName": {
+      "message": "Charset"
+   },
+   "default": {
+      "message": "Výchozí"
+   },
+   "encodingArabic": {
+      "message": "arabština"
+   },
+   "encodingBaltic": {
+      "message": "Baltské jazyky"
+   },
+   "encodingCeltic": {
+      "message": "Keltské jazyky"
+   },
+   "encodingCentralEuropean": {
+      "message": "Středoevropské jazyky"
+   },
+   "encodingChineseSimplified": {
+      "message": "Zjednodušená čínština"
+   },
+   "encodingChineseTraditional": {
+      "message": "Tradiční čínština"
+   },
+   "encodingCyrillic": {
+      "message": "Cyrilice"
+   },
+   "encodingGreek": {
+      "message": "řečtina"
+   },
+   "encodingHebrew": {
+      "message": "hebrejština"
+   },
+   "encodingJapanese": {
+      "message": "japonština"
+   },
+   "encodingKorean": {
+      "message": "korejština"
+   },
+   "encodingNordic": {
+      "message": "Severské jazyky"
+   },
+   "encodingRomanian": {
+      "message": "rumunština"
+   },
+   "encodingSouthEuropean": {
+      "message": "Jihoevropské jazyky"
+   },
+   "encodingThai": {
+      "message": "thajština"
+   },
+   "encodingTurkish": {
+      "message": "turečtina"
+   },
+   "encodingUnicode": {
+      "message": "Unicode"
+   },
+   "encodingVietnamese": {
+      "message": "vietnamština"
+   },
+   "encodingWestern": {
+      "message": "Západní jazyky"
+   },
+   "staticEncodingList": {
+      "message": "ISO-8859-2,Windows-1250"
+   },
+   "tipCurrent": {
+      "message": "Aktuální stránka"
+   }
+}
